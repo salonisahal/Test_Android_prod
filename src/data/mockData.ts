@@ -68,6 +68,13 @@ export const testimonials: Testimonial[] = [
     review: 'We replaced three tools with Circle and gained a unified engagement view instantly.',
     rating: 5,
   },
+  {
+    id: 'testimonial-5',
+    name: 'Anuradha',
+    company: 'Bluewave Labs',
+    review: 'Circle has been a fantastic upgrade for our team. The insights are clear, the UI is delightful, and onboarding felt effortless.',
+    rating: 5,
+  },
 ];
 
 export const pricingPlans: PricingPlan[] = [
